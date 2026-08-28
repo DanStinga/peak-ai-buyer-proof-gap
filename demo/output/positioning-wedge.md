@@ -1,0 +1,60 @@
+# Buyer-proof gap report: AI coding-agent harnesses
+
+**Founder user:** An early-stage AI developer-tool founder  
+**Target buyer:** A technical founder or CTO at a 10–100 person software company  
+**Incumbents:** Cursor and GitHub Copilot  
+**Retrieved:** 2026-08-28  
+**Retrieval status:** Eight vendor pages fetched live; buyer-priority research used from the dated committed snapshot in `demo/input/market-brief.md`
+
+## Executive finding
+
+Both incumbents publicly document strong agent harnesses. Cursor emphasizes full-computer execution, review artifacts, live takeover, parallel agents, and subscriptions; GitHub Copilot emphasizes a GitHub-native branch-to-PR lifecycle, tests and linters in an Actions environment, extensibility, and traceability through commits and logs. [C2][C3][G2][G3]
+
+The defensible opening is therefore **not** “our model is more reliable.” The supplied evidence cannot prove that. A candidate wedge is a **portable proof-of-work contract**: make every agent run end with a vendor-neutral bundle of tests, diffs, artifacts, explicit failures, and human approvals that follows reusable Agent Skills across local and cloud harnesses. This is a positioning hypothesis, not evidence of unmet demand.
+
+## Five-row proof matrix
+
+| Priority | Buyer question | Cursor public proof | GitHub Copilot public proof | Gap classification | Confidence |
+| --- | --- | --- | --- | --- | --- |
+| 1. Verifiable outcomes and recovery | Can a small team see that work was tested, inspect evidence, recover from failures, and retain human control? | Cloud Agents can interact with a desktop/browser to verify changes, attach screenshots, videos, and log references to PRs, allow remote human takeover, and automatically attempt eligible GitHub Actions CI fixes on Teams. [C2] | The cloud agent runs in an ephemeral GitHub Actions environment where it can execute tests and linters; users can review diffs and iterate before a PR, while commits and logs make work visible. [G2] | **Differentiated proof:** both document verification; Cursor foregrounds artifacts, takeover, and CI follow-up, while Copilot foregrounds GitHub-native review history. Neither page proves raw output accuracy. | High |
+| 2. Reusable skills and instructions | Can founders encode repeatable engineering workflows instead of re-prompting every task? | Skills are described as portable, version-controlled packages under an open standard; they may contain scripts, templates, and references, and Cursor discovers project and user skill directories automatically. [C1] | Skills use the same open standard and may contain instructions, scripts, and resources. GitHub documents project and personal skills across cloud agent, code review, CLI, app, VS Code, and JetBrains. [G1] | **Parity:** both provide strong, portable skill evidence. Surface coverage differs, but the supplied pages do not support a decisive winner. | High |
+| 3. End-to-end execution reach | Can an agent move from a request to verified work without trapping the founder in one synchronous editor session? | Cloud Agents run in isolated VMs with desktop/browser control; the Agents Window spans local, cloud, and remote environments, supports local/cloud handoff, parallel agents, cloud subagents, and isolated worktrees. [C2][C3] | The cloud agent researches, plans, edits a branch, runs tests, works in the background, and can create a PR. Copilot CLI supplies a local terminal surface. The cloud path is limited to one repository, one branch, one PR, and 59 minutes per session. [G2][G3] | **Differentiated proof:** Cursor documents broader environment and parallel-work flexibility; Copilot documents a tighter GitHub-native issue/branch/PR path. Best fit depends on workflow. | High |
+| 4. Extensibility and orchestration | Can a startup connect tools, enforce controls, preserve context, and scale beyond one agent? | Cloud Agents support HTTP and stdio MCP servers, OAuth, run diagnostics, and event subscriptions; Agents Window documents parallel agents and worktree isolation. [C2][C3] | Copilot documents MCP, custom agents, hooks, skills, and repository memory; its CLI exposes tool permissions, while its cloud agent includes GitHub and Playwright MCP and can use specialized agents. [G2][G3] | **Parity with a public-proof gap:** both show broad extensibility. The supplied pages do not document a shared, vendor-neutral format for carrying verification evidence and approval state between harnesses. | Medium-high |
+| 5. Founder economics and operating friction | Can a small company understand and control the cost and workflow commitment? | Cursor Teams lists Standard at $40/user/month and Premium at $120/user/month. Included usage is per user on Teams, on-demand usage is enabled by default, and team spending limits are available; third-party models add a $0.25-per-million-token Cursor rate. [C4] | Copilot Business lists $19/user/month with 1,900 monthly AI credits; Enterprise lists $39 with 3,900. Credits pool at the billing-entity level, additional usage costs $0.01 per credit, and budgets are available. [G4] | **Differentiated proof:** Copilot documents a lower team entry price and pooled credits; Cursor documents active-seat billing and model-level usage mechanics. Actual total cost remains workload-dependent. | High |
+
+## Conditional positioning hypothesis
+
+> For technical founders who already use coding agents but do not trust invisible “done” claims, position the new tool as the **proof-carrying agent harness**: reusable Agent Skills go in; a portable review bundle of tests, diffs, artifacts, approvals, and explicit failures comes out—across local and cloud execution.
+
+### Why this hypothesis follows from the evidence
+
+1. The buyer snapshot shows a trust problem: 46% distrusted AI-output accuracy versus 33% who trusted it; 87% expressed accuracy concern. [B1]
+2. Both incumbents document substantial verification and extensibility features, so a generic “agentic” or “supports skills” claim is parity, not a wedge. [C1][C2][G1][G2]
+3. Their supplied public pages describe evidence inside their own workflows, but do not establish a portable cross-harness outcome contract. [C2][C3][G2][G3]
+
+**Confidence:** Medium. This is an evidence-backed messaging hypothesis, not proof of buyer demand or a missing incumbent capability.
+
+**Validation test:** Show 8–10 target CTOs two landing-page concepts—“faster autonomous coding” versus “every run ships proof”—and ask which they would pilot on a real backlog item. Predefine success as at least 6 choosing the proof-led concept and naming verification or reviewability unprompted. Record only aggregate results with permission.
+
+## What this does not prove
+
+- It does not benchmark generated-code accuracy, task success rate, latency, or model quality.
+- A missing statement in these eight pages does not mean either vendor lacks the capability.
+- A public-evidence gap does not prove an underserved market; interviews or a message test must validate demand.
+- Privacy, training use, retention, formal compliance, IDE migration cost, and full model availability were not assessed in this 60-second comparison.
+- Pricing is a dated public snapshot. Actual cost depends on workload, model choice, plan eligibility, and future changes.
+- GitHub Copilot CLI details were fetched live, but the page renderer returned the article as a downloaded text result rather than inline content.
+
+## Source ledger
+
+| ID | Page | Vendor | URL | Retrieved | Status |
+| --- | --- | --- | --- | --- | --- |
+| B1 | 2025 Developer Survey — AI | Stack Overflow | https://survey.stackoverflow.co/2025/ai | 2026-08-28 | Dated committed snapshot |
+| C1 | Agent Skills | Cursor | https://cursor.com/docs/skills | 2026-08-28 | Live |
+| C2 | Cloud Agent capabilities | Cursor | https://cursor.com/docs/cloud-agent/capabilities | 2026-08-28 | Live |
+| C3 | Agents Window | Cursor | https://cursor.com/docs/agent/agents-window | 2026-08-28 | Live |
+| C4 | Team Pricing | Cursor | https://cursor.com/docs/account/teams/pricing | 2026-08-28 | Live |
+| G1 | About agent skills | GitHub Copilot | https://docs.github.com/en/copilot/concepts/agents/about-agent-skills | 2026-08-28 | Live |
+| G2 | About GitHub Copilot cloud agent | GitHub Copilot | https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent | 2026-08-28 | Live |
+| G3 | About Copilot CLI | GitHub Copilot | https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli | 2026-08-28 | Live |
+| G4 | Organization and enterprise billing | GitHub Copilot | https://docs.github.com/en/copilot/concepts/billing/organizations-and-enterprises | 2026-08-28 | Live |

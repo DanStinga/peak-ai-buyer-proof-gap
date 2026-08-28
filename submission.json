@@ -1,18 +1,21 @@
 {
   "schema_version": 2,
   "team": {
-    "name": "TODO team name",
-    "members": ["TODO member 1"]
+    "name": "Peak AI",
+    "members": ["Dan Stinga", "Sergiu Craioveanu"]
   },
-  "track": "TODO one of: ai-search-optimization | personalized-growth-engines | churn-detection | synthetic-buyer-simulations | plg-automation | multi-agent-orchestration | custom",
-  "problem": "TODO one sentence: who has what GTM problem and what the skill produces",
-  "entry_skill": ".agents/skills/TODO-skill-name/SKILL.md",
+  "track": "synthetic-buyer-simulations",
+  "problem": "An early-stage AI developer-tool founder needs to turn skeptical technical-buyer priorities and incumbent public evidence into one defensible positioning hypothesis.",
+  "entry_skill": ".agents/skills/buyer-proof-gap/SKILL.md",
   "skills": [
-    { "path": ".agents/skills/TODO-skill-name/SKILL.md", "role": "TODO the one job this skill owns" }
+    {
+      "path": ".agents/skills/buyer-proof-gap/SKILL.md",
+      "role": "Compares two incumbents' public proof against a declared buyer brief and produces one conditional positioning hypothesis."
+    }
   ],
   "seed_prompt": "demo/seed-prompt.md",
-  "input": "demo/input/TODO-file",
-  "output": "demo/output/TODO-file",
+  "input": "demo/input/market-brief.md",
+  "output": "demo/output/positioning-wedge.md",
   "evals": "demo/evals.md",
   "run_sheet": "DEMO.md"
 }
