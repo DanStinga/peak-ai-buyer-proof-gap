@@ -2,7 +2,7 @@
   "schema_version": 2,
   "team": {
     "name": "Peak AI",
-    "members": ["Dan Stinga", "Sergiu Craioveanu"]
+    "members": ["Dan Stinga"]
   },
   "track": "synthetic-buyer-simulations",
   "problem": "An early-stage AI developer-tool founder needs to turn skeptical technical-buyer priorities and incumbent public evidence into one defensible positioning hypothesis.",

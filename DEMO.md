@@ -4,7 +4,7 @@ The organizer presents this repository in 2 minutes. Fallback at about 60 second
 
 ## Say this — 20 seconds
 
-**Team:** Peak AI — Dan Stinga and Sergiu Craioveanu
+**Team:** Peak AI — Dan Stinga
 
 **Track:** synthetic-buyer-simulations
 
@@ -27,7 +27,7 @@ Say: “Coding agents all promise leverage. Peak AI asks a harder GTM question: 
 
 **Result:** Open `out/positioning-wedge.md`, then “Conditional positioning hypothesis.” The candidate wedge is a proof-carrying agent harness: reusable skills in; portable tests, diffs, artifacts, approvals, and explicit failures out.
 
-**Evidence:** Point to the five-row matrix and source ledger. Eight official Cursor and GitHub pages were fetched live; every row shows classification and confidence.
+**Evidence:** Point to the five-row matrix and source ledger. The fallback was produced from eight official pages fetched live; every fresh report labels each source live, cached, or unavailable.
 
 **Fallback output was produced:** 2026-08-28 at 19:02 EEST by running the declared source set with Cursor Agent, GPT-5.6 Sol.
 
