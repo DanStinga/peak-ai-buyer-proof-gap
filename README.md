@@ -16,6 +16,7 @@ The representative run asks what Cursor and GitHub Copilot publicly prove for a 
 - Gives each factual claim a source URL, retrieval date, and confidence.
 - Distinguishes `documented`, `partial`, `not evidenced`, and `unavailable`.
 - Returns an evidence-grounded skeptical-buyer reaction for every criterion.
+- Ranks unresolved objections and maps each one to the exact supplied pages that answer fully, partly, or not at all.
 - Never turns missing website evidence into a missing-product claim.
 - Uses a dated evidence snapshot when live retrieval fails and labels it cached.
 - Stops at a positioning hypothesis with a validation test; it never claims proven market demand.
@@ -24,7 +25,7 @@ The representative run asks what Cursor and GitHub Copilot publicly prove for a 
 
 The current recommendation to test is **“Every agent run ships proof”**: reusable Agent Skills go in; a portable review bundle of tests, diffs, artifacts, approvals, and explicit failures comes out.
 
-The skill recommends this message; it does not build the proposed harness or prove demand. The supplied evidence shows a public-proof opening, not that incumbents lack those capabilities or that buyers will pay for it. Peak AI is the team name, not a vendor.
+The highest-ranked unresolved objection is whether one comparable evidence and approval bundle follows a reusable skill across local and cloud harnesses. The skill recommends a message test around that gap; it does not build the proposed harness or prove demand. Peak AI is the team name, not a vendor.
 
 ## Run
 
@@ -38,8 +39,9 @@ When a live source fails, the skill may use the dated source snapshot and labels
 | --- | --- |
 | Entry skill | [`.agents/skills/buyer-proof-gap/SKILL.md`](.agents/skills/buyer-proof-gap/SKILL.md) |
 | Representative input | [`demo/input/market-brief.md`](demo/input/market-brief.md) |
-| Hashed live-fetch receipt | [`demo/receipts/representative-fetch-status.md`](demo/receipts/representative-fetch-status.md) |
-| Cached source-evidence fallback | [`demo/input/snapshots/vendor-evidence.md`](demo/input/snapshots/vendor-evidence.md) |
+| Observed run receipts | [`demo/output/run-receipts.md`](demo/output/run-receipts.md) |
+| Raw hashed live-fetch receipt | [`demo/receipts/representative-fetch-status.md`](demo/receipts/representative-fetch-status.md) |
+| Cached source-evidence fallback | [`demo/input/vendor-evidence-snapshot.md`](demo/input/vendor-evidence-snapshot.md) |
 | Pre-generated stage fallback | [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md) |
 | Three required evals plus reuse check | [`demo/evals.md`](demo/evals.md) |
 | Two-minute run sheet | [`DEMO.md`](DEMO.md) |

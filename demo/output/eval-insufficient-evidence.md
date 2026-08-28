@@ -3,14 +3,24 @@
 - **Input:** `demo/input/eval-insufficient-evidence.md`
 - **Run date:** 2026-08-28
 - **Outcome:** No defensible positioning hypothesis
-- **Fetch receipt:** `demo/receipts/insufficient-evidence-fetch-manifest.json` — both declared pages returned HTTP 404 in 382 ms
+- **Fetch receipt:** `demo/output/run-receipts.md` — both declared pages returned HTTP 404 in 382 ms
 
-## Retrieval
+## Source ledger
 
-| Vendor | URL | Observed result | Status |
-| --- | --- | --- | --- |
-| Cursor | https://cursor.com/docs/skillathon-page-that-does-not-exist | HTTP 404 Not Found | Unavailable |
-| GitHub Copilot | https://docs.github.com/en/copilot/skillathon-page-that-does-not-exist | HTTP 404 Not Found | Unavailable |
+| Page | Vendor | URL | Retrieved | Observed result | Status |
+| --- | --- | --- | --- | --- | --- |
+| Intentional missing documentation path | Cursor | https://cursor.com/docs/skillathon-page-that-does-not-exist | 2026-08-28 | HTTP 404 Not Found | Unavailable |
+| Intentional missing documentation path | GitHub Copilot | https://docs.github.com/en/copilot/skillathon-page-that-does-not-exist | 2026-08-28 | HTTP 404 Not Found | Unavailable |
+
+## Synthetic buyer verdict
+
+**Decision:** Abstain. Neither declared page can support an objection assessment.
+
+| Rank | Buyer objection | Exact supplied-page map | Coverage |
+| ---: | --- | --- | --- |
+| 1 | Can the founder verify work and recovery? | Both declared URLs returned HTTP 404. | `unavailable` |
+| 2 | Can the founder reuse encoded workflows? | Both declared URLs returned HTTP 404. | `unavailable` |
+| 3 | Can the founder understand and control cost? | Both declared URLs returned HTTP 404. | `unavailable` |
 
 ## Criteria
 

@@ -29,18 +29,20 @@ If any required field is missing, state what is missing and stop. Do not choose 
 10. Compare proof, not presumed product quality. Do not score raw model accuracy or reliability from marketing claims. For reliability, assess observable controls such as tests, CI recovery, diffs, logs, artifacts, approvals, and failure handling.
 11. Label each row as `parity`, `differentiated proof`, `public-evidence gap`, or `incomparable`.
 12. Give the constrained buyer one evidence-grounded reaction per criterion: `proof accepted`, `follow-up required`, or `cannot assess`. Do not invent emotion, purchase intent, or behavior.
-13. Propose one conditional positioning hypothesis only when the buyer priority is explicit and the evidence reveals a relevant proof gap. State what research would validate or falsify it. If evidence is too thin, say no defensible hypothesis was found.
+13. Rank up to three unresolved objections drawn only from the declared criteria. For each, mark the supplied proof `answered`, `partial`, `unanswered`, or `unavailable` and name the exact source IDs or URLs that answer or fail to answer it. `Unanswered` describes page coverage, never product capability.
+14. Propose one conditional positioning hypothesis only when the buyer priority is explicit and the evidence reveals a relevant proof gap. State what research would validate or falsify it. If evidence is too thin, say no defensible hypothesis was found.
 
 ## Output
 
 Write the path requested by the prompt. Include:
 
 1. user, target buyer, compared incumbents, retrieval date, and live-versus-cached status;
-2. exactly one row per declared criterion, preserving its priority order;
-3. for each row: buyer question, evidence for both incumbents, proof-gap classification, constrained buyer reaction, confidence, and citations;
-4. one conditional positioning hypothesis or an explicit abstention;
-5. `What this does not prove`, including unavailable sources and material limitations;
-6. a source ledger with page title, vendor, URL, retrieval date, and retrieval status.
+2. a compact `Synthetic buyer verdict` with the decision and ranked objection-to-page map;
+3. exactly one row per declared criterion, preserving its priority order;
+4. for each row: buyer question, evidence for both incumbents, proof-gap classification, constrained buyer reaction, confidence, and citations;
+5. one conditional positioning hypothesis or an explicit abstention;
+6. `What this does not prove`, including unavailable sources and material limitations;
+7. a source ledger with page title, vendor, URL, retrieval date, and retrieval status.
 
 After writing the file, print only its path, the highest-priority row, and either the hypothesis or the honest abstention.
 
@@ -55,4 +57,4 @@ After writing the file, print only its path, the highest-priority row, and eithe
 
 ## Done when
 
-The report exists, every factual claim has a source and retrieval date, every missing answer is visible, every row has a constrained buyer reaction, exactly one positioning hypothesis or abstention is present, and the limitations distinguish a public-proof gap from a product or market gap.
+The report exists, every factual claim has a source and retrieval date, every missing answer is visible, every row has a constrained buyer reaction, the ranked objections map to exact supplied pages, exactly one positioning hypothesis or abstention is present, and the limitations distinguish a public-proof gap from a product or market gap.

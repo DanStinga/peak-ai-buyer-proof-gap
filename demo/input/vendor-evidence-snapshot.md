@@ -2,7 +2,7 @@
 
 - **Retrieved:** 2026-08-28
 - **Method:** Official pages fetched during the Skillathon build window with public, unauthenticated requests accepting Markdown.
-- **Receipt:** [`../../receipts/representative-fetch-manifest.json`](../../receipts/representative-fetch-manifest.json) records HTTP status, timestamps, byte counts, and SHA-256 capture hashes.
+- **Receipt:** [`../receipts/representative-fetch-manifest.json`](../receipts/representative-fetch-manifest.json) records HTTP status, timestamps, byte counts, and SHA-256 capture hashes.
 - **Use:** Fallback evidence only when the live source manifest is unavailable. Never label this file live.
 
 ## C1 — Cursor Agent Skills

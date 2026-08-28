@@ -4,7 +4,7 @@
 - Exact command: `node .agents/skills/buyer-proof-gap/scripts/fetch-sources.mjs demo/input/market-brief.md`
 - Fetch elapsed: 422 ms
 - Machine-readable receipt: [`representative-fetch-manifest.json`](representative-fetch-manifest.json)
-- Committed evidence excerpts: [`../input/snapshots/vendor-evidence.md`](../input/snapshots/vendor-evidence.md)
+- Committed evidence excerpts: [`../input/vendor-evidence-snapshot.md`](../input/vendor-evidence-snapshot.md)
 
 | Status | URL | Observed result |
 | --- | --- | --- |

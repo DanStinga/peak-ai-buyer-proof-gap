@@ -36,8 +36,8 @@ What public proof do Cursor and GitHub Copilot provide for governing AI-assisted
 
 ## Dated fallback evidence
 
-If live retrieval fails, use `demo/input/snapshots/vendor-evidence.md` and label it cached.
+If live retrieval fails, use `demo/input/vendor-evidence-snapshot.md` and label it cached.
 
 ## Required artifact
 
-Write `demo/output/eval-reuse-team-buyer.md`. Preserve the three criteria, give one evidence-grounded skeptical-VP reaction per criterion, distinguish public proof from capability, and produce at most one conditional positioning hypothesis.
+Write `demo/output/eval-reuse-team-buyer.md`. Preserve the three criteria, give one evidence-grounded skeptical-VP reaction per criterion, rank unresolved objections with an exact page map, distinguish public proof from capability, and produce at most one conditional positioning hypothesis.

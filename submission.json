@@ -5,17 +5,17 @@
     "members": ["Dan Stinga"]
   },
   "track": "synthetic-buyer-simulations",
-  "problem": "An early-stage AI developer-tool founder needs a constrained skeptical-CTO simulation that turns incumbent public proof into one testable positioning hypothesis or an honest abstention.",
+  "problem": "An early-stage AI developer-tool founder needs a constrained skeptical-CTO simulation that maps objections to incumbent proof pages and returns one testable positioning hypothesis or an honest abstention.",
   "entry_skill": ".agents/skills/buyer-proof-gap/SKILL.md",
   "skills": [
     {
       "path": ".agents/skills/buyer-proof-gap/SKILL.md",
-      "role": "Applies a declared skeptical-buyer brief to two incumbents' public proof, returns a buyer reaction per criterion, and produces one conditional positioning hypothesis or an honest abstention."
+      "role": "Applies a declared skeptical-buyer brief, ranks objections against exact incumbent pages, and produces one conditional positioning hypothesis or an honest abstention."
     }
   ],
   "seed_prompt": "demo/seed-prompt.md",
-  "input": "demo/input/market-brief.md",
-  "output": "demo/output/positioning-wedge.md",
+  "input": "demo/input",
+  "output": "demo/output",
   "evals": "demo/evals.md",
   "run_sheet": "DEMO.md"
 }

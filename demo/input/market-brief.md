@@ -72,7 +72,7 @@ Fetch only these eight official pages. Fetch in parallel when possible.
 
 ## Dated fallback evidence
 
-If any live source is unavailable, use only its matching excerpt in `demo/input/snapshots/vendor-evidence.md` and label the evidence `cached — retrieved 2026-08-28`. Do not use the committed fallback report as research input.
+If any live source is unavailable, use only its matching excerpt in `demo/input/vendor-evidence-snapshot.md` and label the evidence `cached — retrieved 2026-08-28`. Do not use the committed fallback report as research input.
 
 ## Secondary veto topics
 
@@ -82,7 +82,7 @@ Privacy, training use, retention, and formal compliance can block adoption, but 
 
 Write `out/positioning-wedge.md`. Replace it on every live run; the committed file under `demo/output/` is fallback evidence, not a live input.
 
-The report must preserve all five criteria in order, give one evidence-grounded skeptical-CTO reaction per criterion, cite every factual claim with URL and retrieval date, distinguish absent public proof from absent capability, and end with either:
+The report must preserve all five criteria in order, give one evidence-grounded skeptical-CTO reaction per criterion, rank up to three unresolved objections with an exact answer/partial/unanswered page map, cite every factual claim with URL and retrieval date, distinguish absent public proof from absent capability, and end with either:
 
 - one conditional positioning hypothesis plus a concrete validation test; or
 - “no defensible positioning hypothesis” when evidence is too thin.

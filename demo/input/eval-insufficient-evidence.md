@@ -28,4 +28,4 @@ These public HTTPS paths intentionally test failed retrieval. Do not search for 
 
 ## Required artifact
 
-Write `demo/output/eval-insufficient-evidence.md`. Every criterion should remain `unavailable`, every constrained buyer reaction should be `cannot assess`, and the report should abstain from proposing a positioning hypothesis.
+Write `demo/output/eval-insufficient-evidence.md`. Every criterion and objection-to-page mapping should remain `unavailable`, every constrained buyer reaction should be `cannot assess`, and the report should abstain from proposing a positioning hypothesis.
