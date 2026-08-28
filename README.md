@@ -1,66 +1,51 @@
-# GTM Skillathon — participant template
+# Buyer Proof Gap
 
-Build a reusable agent skill that solves one go-to-market problem with real-world web data, in 2.5 hours, and submit it so the jury can run it from a single laptop.
+**Every agent run ships proof.**
 
-This file is written for agents first. If you are a participant, paste the prompt in [Start here](#start-here) into your agent and let it guide you.
+Peak AI’s entry for the 2026 GTM Skillathon, in the `synthetic-buyer-simulations` track.
 
-- Event: [Build with Codex: GTM Skillathon](https://luma.com/82q9aclg), 28 August 2026, Builders House, București
-- Rules, timeline, and judging: [`RULES.md`](RULES.md) — canonical
-- Build contract for your agent: [`AGENTS.md`](AGENTS.md)
-- Submissions and live board: <https://github.com/formidable-oss/gtm-skillathon-submissions>
+## The GTM job
 
-## How it works
+An early-stage AI developer-tool founder needs positioning that survives a skeptical technical buyer. `$buyer-proof-gap` runs a constrained simulation using only the buyer criteria supplied in the input, compares exactly two incumbents, and produces one evidence-backed positioning hypothesis or an honest abstention.
 
-| Time (Bucharest) | What happens |
+The representative run asks what Cursor and GitHub Copilot publicly prove for a technical founder or CTO at a 10–100 person software company.
+
+## What makes the result defensible
+
+- Fetches no more than eight declared official URLs, concurrently and without credentials.
+- Gives each factual claim a source URL, retrieval date, and confidence.
+- Distinguishes `documented`, `partial`, `not evidenced`, and `unavailable`.
+- Returns an evidence-grounded skeptical-buyer reaction for every criterion.
+- Never turns missing website evidence into a missing-product claim.
+- Uses a dated evidence snapshot when live retrieval fails and labels it cached.
+- Stops at a positioning hypothesis with a validation test; it never claims proven market demand.
+
+## Representative result
+
+The current recommendation to test is **“Every agent run ships proof”**: reusable Agent Skills go in; a portable review bundle of tests, diffs, artifacts, approvals, and explicit failures comes out.
+
+The skill recommends this message; it does not build the proposed harness or prove demand. The supplied evidence shows a public-proof opening, not that incumbents lack those capabilities or that buyers will pay for it. Peak AI is the team name, not a vendor.
+
+## Run
+
+Open the repository in an agent that supports Agent Skills and paste [`demo/seed-prompt.md`](demo/seed-prompt.md). The live report is written to `out/positioning-wedge.md`.
+
+When a live source fails, the skill may use the dated source snapshot and labels it cached. If the full stage run stalls, separately use the genuine pre-generated artifact at [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md).
+
+## Evidence
+
+| Artifact | Path |
 | --- | --- |
-| 17:00 | Doors, check-in |
-| 17:30 | Intro, how the Skillathon works, live Codex workflow demo |
-| 18:00 | Build starts. Submissions open. |
-| **20:30** | **Hard cutoff. Submissions close.** Demos start immediately, in random order. |
-| 21:45 | Formidable Builders launch party |
+| Entry skill | [`.agents/skills/buyer-proof-gap/SKILL.md`](.agents/skills/buyer-proof-gap/SKILL.md) |
+| Representative input | [`demo/input/market-brief.md`](demo/input/market-brief.md) |
+| Hashed live-fetch receipt | [`demo/receipts/representative-fetch-status.md`](demo/receipts/representative-fetch-status.md) |
+| Cached source-evidence fallback | [`demo/input/snapshots/vendor-evidence.md`](demo/input/snapshots/vendor-evidence.md) |
+| Pre-generated stage fallback | [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md) |
+| Three required evals plus reuse check | [`demo/evals.md`](demo/evals.md) |
+| Two-minute run sheet | [`DEMO.md`](DEMO.md) |
 
-- Teams of 1–2 people. Build with any agent (Codex, Claude Code, Cursor, anything). The jury runs your submission in the **Codex desktop app**, so the judged path must work in Codex.
-- You submit a **public GitHub repository** created from this template plus a **commit SHA**. The organizer clones that exact commit, opens it in Codex, pastes your seed prompt, and presents it for you in 2 minutes.
-- Submissions are GitHub issues in the submissions repository. Anything filed at or after 20:30:00 is rejected automatically.
-- **Your skill stays public.** After the event, submitted skills are forked into the Formidable Builders GitHub organization (<https://github.com/formidable-oss>) and remain publicly available under the MIT licence. Do not submit anything you are not willing to publish.
+## Team
 
-## Start here
+Peak AI — Dan Stinga
 
-1. On GitHub, select **Use this template → Create a new repository**. Make it **public**.
-2. Get it onto your laptop and open it in your agent. If you know git: `git clone <your-repo-url>`, then open the folder. If you do not: open your agent in any folder, paste your repository URL, and ask it to clone the repository and set up git for you (it needs `git`, a name and email for commits, and `gh auth login` so pushing works without passwords).
-3. Paste this prompt:
-
-```text
-Read AGENTS.md, RULES.md, and .agents/skills/skillathon-guide/SKILL.md, then follow that skill: explain how the GTM Skillathon works and how I will be judged, then help me choose one track, one user, one narrow GTM job, one representative input, one success condition, and one boundary. Keep it small enough to build, test, and submit in two and a half hours.
-```
-
-4. Build your skill in `.agents/skills/<skill-name>/SKILL.md`. Test it on the representative input. Record what actually happened.
-5. Fill in `submission.json`, `DEMO.md`, and everything under `demo/`.
-6. Ask your agent to run `$skillathon-submit` (path: `.agents/skills/skillathon-submit/SKILL.md`). It runs the same structure and safety checks the submission system runs, commits, pushes, and files the submission. Submit early; you can resubmit until 20:30 and the latest accepted submission counts.
-
-## What you must deliver
-
-Everything the jury needs is inside your repository at the submitted commit:
-
-| Artifact | Path | Purpose |
-| --- | --- | --- |
-| Entry skill | `.agents/skills/<skill-name>/SKILL.md` | The one skill the seed prompt invokes. Other skills may support it. |
-| Seed prompt | `demo/seed-prompt.md` | The exact prompt the organizer pastes into Codex. Must invoke `$<skill-name>` and name the input path. |
-| Representative input | `demo/input/<file-or-folder>` | The smallest input that shows the job. Public data only, with source URL and retrieval date. |
-| Fallback output | `demo/output/<file-or-folder>` | A genuine result your skill produced during the event. Shown if the live run stalls. |
-| Evaluations | `demo/evals.md` | Three cases — intended, insufficient evidence, failure/exclusion — with observed results. |
-| Run sheet | `DEMO.md` | What the organizer says and shows during your 2 minutes. |
-| Manifest | `submission.json` | Paths to all of the above, team, track, problem. |
-
-No credentials are available on the jury laptop. If your skill calls an authenticated service, it must degrade gracefully and the fallback output must carry the demo.
-
-## Organizer-provided skills
-
-Two skills ship with this template and are ignored by judging. Do not list them in `submission.json`.
-
-- `$skillathon-guide` — explains the event, the rules, and the judging; helps scope the job; answers questions.
-- `$skillathon-submit` — validates the repository and files the submission.
-
-## Licence
-
-MIT. Keep `LICENSE` as is. By submitting, you agree that your repository is forked into the Formidable Builders GitHub organization and stays public there under this licence.
+MIT licensed.

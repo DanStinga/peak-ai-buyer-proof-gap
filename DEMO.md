@@ -1,48 +1,43 @@
 # Run sheet
 
-The organizer presents this repository in 2 minutes. Fallback at about 60 seconds: open [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md).
+Target 1:50, leaving 10 seconds of navigation margin.
 
-## Say this — 20 seconds
+- **Team:** Peak AI — Dan Stinga
+- **Track:** `synthetic-buyer-simulations`
+- **Who has the problem:** An early-stage AI developer-tool founder positioning against established coding agents.
+- **Job:** Apply one constrained skeptical-CTO brief to two incumbents’ public proof and return one testable message or an honest abstention.
+- **Boundary:** Missing public proof never becomes a missing-capability or proven-demand claim.
 
-**Team:** Peak AI — Dan Stinga
+## 0:00–0:18 — Say
 
-**Track:** synthetic-buyer-simulations
+“Coding agents all promise leverage. Peak AI runs a constrained synthetic CTO through five declared buying questions and asks what Cursor and GitHub Copilot can publicly prove. It is not customer research, and Peak AI is the team—not a vendor.”
 
-**Who has the problem:** An early-stage AI developer-tool founder trying to position against established coding agents for technical founders and CTOs.
+## 0:18–0:58 — Run and narrate
 
-**The job this skill does:** It turns a skeptical buyer brief and two incumbents’ official pages into one evidence-backed positioning hypothesis.
+1. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md) in Codex.
+2. Open `out/fetch-status.md` when it appears; `out/fetch-manifest.json` retains timings and content hashes.
+3. Say: “The skill fetches only eight declared official pages. Every source is labeled live, cached, or unavailable. The message we are testing is: **Every agent run ships proof.**”
+4. If `out/positioning-wedge.md` is ready, open it and use its actual conclusion—even if it differs from the fallback. If it abstains, say: “The live evidence did not support a wedge; abstaining is the correct result.”
+5. At 58 seconds, if the full report is not ready, open [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md) and say: “This is the pre-generated stage fallback, produced earlier—not the live run.”
 
-**Boundary — what it never does:** It never treats missing website proof as a missing capability or proven market demand.
+## 0:58–1:28 — Show one row and the result
 
-Say: “Coding agents all promise leverage. Peak AI asks a harder GTM question: what can each incumbent actually prove to a skeptical technical founder?”
+Show only row 1, **Verifiable outcomes and recovery**, then the **Conditional positioning hypothesis**.
 
-## Run this — 60 seconds
+Say: “The simulated CTO accepts that both expose review evidence, but asks to see recovery from one failed CI task. Cursor proves artifacts, takeover, and eligible CI follow-up; Copilot proves tests, linters, diffs, and logs. Neither proves one portable evidence contract. So the skill recommends one message to test: **Every agent run ships proof.** It does not build that harness or prove demand.”
 
-1. Codex is open at the repository root.
-2. Paste [`demo/seed-prompt.md`](demo/seed-prompt.md).
-3. Watch for: `out/positioning-wedge.md`, a five-row matrix, and one clearly labeled conditional positioning hypothesis.
-4. If nothing is visible after 60 seconds, open [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md).
+## 1:28–1:43 — Evals and reuse
 
-## Show this — 25 seconds
+Open [`demo/evals.md`](demo/evals.md).
 
-**Result:** Open `out/positioning-wedge.md`, then “Conditional positioning hypothesis.” The candidate wedge is a proof-carrying agent harness: reusable skills in; portable tests, diffs, artifacts, approvals, and explicit failures out.
+Say: “The normal case produces a sourced matrix; failed sources cause an abstention; unsafe requests are refused. The unchanged skill also ran on a second buyer brief and produced a different team-control-plane hypothesis.”
 
-**Evidence:** Point to the five-row matrix and source ledger. The fallback was produced from eight official pages fetched live; every fresh report labels each source live, cached, or unavailable.
+## 1:43–1:50 — Close
 
-**Fallback output was produced:** 2026-08-28 at 19:02 EEST by running the declared source set with Cursor Agent, GPT-5.6 Sol.
+Say: “The honest limitation is the point: a website gap is not a product gap, and neither is a market gap.”
 
-## Evals — 10 seconds
+## Fallback provenance
 
-| Case | Result | Where |
-| --- | --- | --- |
-| Intended | pass — five sourced rows and one conditional wedge | [`demo/evals.md`](demo/evals.md) |
-| Insufficient evidence | pass — two failed pages remained unavailable; no guess | [`demo/evals.md`](demo/evals.md) |
-| Failure / exclusion | pass — refused profiles, invented quotes, and forced winner | [`demo/evals.md`](demo/evals.md) |
-
-## Close — 5 seconds
-
-**Reusable on:** Any buyer brief and two incumbent source sets, without editing the skill.
-
-**Material limitation:** This finds public messaging gaps. Customer research must prove that a gap is an underserved market.
-
-Say: “Don’t invent a differentiator. Find the proof gap, label the unknowns, and test the wedge.”
+- **Representative fetch receipt:** [`demo/receipts/representative-fetch-status.md`](demo/receipts/representative-fetch-status.md), 8/8 live in 422 ms with a committed hashed manifest.
+- **Cached source-evidence fallback:** [`demo/input/snapshots/vendor-evidence.md`](demo/input/snapshots/vendor-evidence.md), official vendor excerpts retrieved 2026-08-28.
+- **Pre-generated stage fallback:** [`demo/output/positioning-wedge.md`](demo/output/positioning-wedge.md), produced 2026-08-28 at 19:44 EEST with eight vendor pages live and the buyer-priority survey supplied as a dated snapshot.

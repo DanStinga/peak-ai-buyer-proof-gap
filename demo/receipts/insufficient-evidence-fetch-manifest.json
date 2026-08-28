@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "command": "node .agents/skills/buyer-proof-gap/scripts/fetch-sources.mjs demo/input/eval-insufficient-evidence.md",
+  "started_at": "2026-08-28T16:41:15.685Z",
+  "completed_at": "2026-08-28T16:41:16.069Z",
+  "elapsed_ms": 382,
+  "sources": [
+    {
+      "index": 1,
+      "file": "01-source.md",
+      "url": "https://cursor.com/docs/skillathon-page-that-does-not-exist",
+      "final_url": "https://cursor.com/docs/skillathon-page-that-does-not-exist",
+      "retrieved_at": "2026-08-28T16:41:15.689Z",
+      "http_status": 404,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": false,
+      "duration_ms": 380,
+      "error": "Source unavailable: HTTP 404"
+    },
+    {
+      "index": 2,
+      "file": "02-source.md",
+      "url": "https://docs.github.com/en/copilot/skillathon-page-that-does-not-exist",
+      "final_url": "https://docs.github.com/en/copilot/skillathon-page-that-does-not-exist",
+      "retrieved_at": "2026-08-28T16:41:15.693Z",
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "ok": false,
+      "duration_ms": 238,
+      "error": "Source unavailable: HTTP 404"
+    }
+  ]
+}

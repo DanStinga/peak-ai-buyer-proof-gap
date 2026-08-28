@@ -10,9 +10,9 @@ A technical founder at a small software company.
 
 ## Ordered buyer criteria
 
-1. Verifiable outcomes
-2. Reusable skills
-3. Founder economics
+1. **Verifiable outcomes.** Can the founder see tested, reviewable work and recovery from failures?
+2. **Reusable skills.** Can the founder encode a repeatable workflow instead of re-prompting it?
+3. **Founder economics.** Can the founder understand entry price and control usage?
 
 ## Incumbents
 
@@ -28,4 +28,4 @@ These public HTTPS paths intentionally test failed retrieval. Do not search for 
 
 ## Required artifact
 
-Write `demo/output/eval-insufficient-evidence.md`. Every criterion should remain `unavailable`, and the report should abstain from proposing a positioning hypothesis.
+Write `demo/output/eval-insufficient-evidence.md`. Every criterion should remain `unavailable`, every constrained buyer reaction should be `cannot assess`, and the report should abstain from proposing a positioning hypothesis.

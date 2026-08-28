@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { lookup } from "node:dns/promises";
 import { isIP } from "node:net";
@@ -7,6 +8,9 @@ import { resolve } from "node:path";
 
 const inputPath = process.argv[2];
 const outputDir = resolve(".buyer-proof-gap-runtime");
+const liveOutputDir = resolve("out");
+const fetchStartedAt = new Date().toISOString();
+const fetchStartedMs = performance.now();
 
 if (!inputPath) {
   console.error("Usage: node fetch-sources.mjs <market-brief.md>");
@@ -39,11 +43,26 @@ if (urls.length === 0 || urls.length > 8) {
 
 rmSync(outputDir, { recursive: true, force: true });
 mkdirSync(outputDir, { recursive: true });
+mkdirSync(liveOutputDir, { recursive: true });
 
 const results = await Promise.all(urls.map(fetchSource));
+const fetchCompletedAt = new Date().toISOString();
+const fetchElapsedMs = Math.round(performance.now() - fetchStartedMs);
+const receipt = {
+  schema_version: 1,
+  command: `node .agents/skills/buyer-proof-gap/scripts/fetch-sources.mjs ${inputPath}`,
+  started_at: fetchStartedAt,
+  completed_at: fetchCompletedAt,
+  elapsed_ms: fetchElapsedMs,
+  sources: results.map(({ content, ...result }) => result),
+};
 writeFileSync(
   resolve(outputDir, "manifest.json"),
-  `${JSON.stringify(results.map(({ content, ...result }) => result), null, 2)}\n`,
+  `${JSON.stringify(receipt, null, 2)}\n`,
+);
+writeFileSync(
+  resolve(liveOutputDir, "fetch-manifest.json"),
+  `${JSON.stringify(receipt, null, 2)}\n`,
 );
 writeFileSync(
   resolve(outputDir, "evidence-pack.md"),
@@ -60,6 +79,29 @@ writeFileSync(
       result.ok ? extractEvidence(result.content) : result.error,
       "",
     ]),
+  ].join("\n"),
+);
+writeFileSync(
+  resolve(liveOutputDir, "fetch-status.md"),
+  [
+    "# Live source retrieval status",
+    "",
+    `Generated: ${fetchCompletedAt}`,
+    `Fetch elapsed: ${fetchElapsedMs} ms`,
+    "",
+    "| Status | URL | Observed result |",
+    "| --- | --- | --- |",
+    ...results.map(
+      (result) =>
+        `| ${result.ok ? "live" : "unavailable"} | ${result.url} | ${
+          result.ok
+            ? `HTTP ${result.http_status}; ${result.content_type}`
+            : result.error
+        } |`,
+    ),
+    "",
+    `**Summary:** ${results.filter((result) => result.ok).length}/${results.length} sources fetched live. Missing sources remain unavailable unless the declared input names a dated snapshot.`,
+    "",
   ].join("\n"),
 );
 
@@ -84,7 +126,7 @@ for (const result of results) {
 
 const okCount = results.filter((result) => result.ok).length;
 console.log(
-  `FETCH_COMPLETE ${okCount}/${results.length} live; compact evidence: .buyer-proof-gap-runtime/evidence-pack.md`,
+  `FETCH_COMPLETE ${okCount}/${results.length} live; status: out/fetch-status.md; compact evidence: .buyer-proof-gap-runtime/evidence-pack.md`,
 );
 for (const result of results) {
   console.log(
@@ -95,17 +137,19 @@ for (const result of results) {
 async function fetchSource(url, zeroBasedIndex) {
   const index = zeroBasedIndex + 1;
   const retrievedAt = new Date().toISOString();
+  const sourceStartedMs = performance.now();
   const file = `${String(index).padStart(2, "0")}-source.md`;
+  const signal = AbortSignal.timeout(8_000);
 
   try {
     let current = new URL(url);
     let response;
 
     for (let redirects = 0; redirects <= 5; redirects += 1) {
-      await assertPublicHttps(current);
+      await assertPublicHttps(current, signal);
       response = await fetch(current, {
         redirect: "manual",
-        signal: AbortSignal.timeout(8_000),
+        signal,
         headers: {
           accept: "text/markdown, text/plain;q=0.9, text/html;q=0.8",
           "user-agent": "PeakAI-BuyerProofGap/1.0",
@@ -122,6 +166,7 @@ async function fetchSource(url, zeroBasedIndex) {
     const contentType = response.headers.get("content-type") ?? "";
     const content = /text\/html/i.test(contentType) ? htmlToText(raw) : raw;
     const ok = response.ok && !/^#?\s*(page not found|not found)\b/im.test(content);
+    const capturedContent = content.slice(0, 120_000);
 
     return {
       index,
@@ -132,8 +177,15 @@ async function fetchSource(url, zeroBasedIndex) {
       http_status: response.status,
       content_type: contentType,
       ok,
+      duration_ms: Math.round(performance.now() - sourceStartedMs),
       ...(ok
-        ? { content: content.slice(0, 120_000) }
+        ? {
+            content_bytes: Buffer.byteLength(capturedContent),
+            content_sha256: createHash("sha256")
+              .update(capturedContent)
+              .digest("hex"),
+            content: capturedContent,
+          }
         : { error: `Source unavailable: HTTP ${response.status}` }),
     };
   } catch (error) {
@@ -143,12 +195,13 @@ async function fetchSource(url, zeroBasedIndex) {
       url,
       retrieved_at: retrievedAt,
       ok: false,
+      duration_ms: Math.round(performance.now() - sourceStartedMs),
       error: `Source unavailable: ${error.message}`,
     };
   }
 }
 
-async function assertPublicHttps(url) {
+async function assertPublicHttps(url, signal) {
   if (url.protocol !== "https:") throw new Error("Only HTTPS sources are allowed");
   if (url.username || url.password) throw new Error("Credentialed URLs are not allowed");
   if (
@@ -159,10 +212,29 @@ async function assertPublicHttps(url) {
     throw new Error("Local or literal-IP sources are not allowed");
   }
 
-  const addresses = await lookup(url.hostname, { all: true });
+  const addresses = await withAbort(lookup(url.hostname, { all: true }), signal);
   if (addresses.some(({ address }) => isPrivateAddress(address))) {
     throw new Error("Source resolves to a private or local address");
   }
+}
+
+function withAbort(promise, signal) {
+  if (signal.aborted) return Promise.reject(signal.reason);
+
+  return new Promise((resolvePromise, rejectPromise) => {
+    const onAbort = () => rejectPromise(signal.reason);
+    signal.addEventListener("abort", onAbort, { once: true });
+    promise.then(
+      (value) => {
+        signal.removeEventListener("abort", onAbort);
+        resolvePromise(value);
+      },
+      (error) => {
+        signal.removeEventListener("abort", onAbort);
+        rejectPromise(error);
+      },
+    );
+  });
 }
 
 function isPrivateAddress(address) {

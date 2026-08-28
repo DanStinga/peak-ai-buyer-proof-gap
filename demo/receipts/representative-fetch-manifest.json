@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "command": "node .agents/skills/buyer-proof-gap/scripts/fetch-sources.mjs demo/input/market-brief.md",
+  "started_at": "2026-08-28T16:40:27.712Z",
+  "completed_at": "2026-08-28T16:40:28.135Z",
+  "elapsed_ms": 422,
+  "sources": [
+    {
+      "index": 1,
+      "file": "01-source.md",
+      "url": "https://cursor.com/docs/skills",
+      "final_url": "https://cursor.com/docs/skills",
+      "retrieved_at": "2026-08-28T16:40:27.715Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 420,
+      "content_bytes": 15841,
+      "content_sha256": "2587ac7166d70713733870a1215b203fd283d5f8274eef9a2ee1503734a3a195"
+    },
+    {
+      "index": 2,
+      "file": "02-source.md",
+      "url": "https://cursor.com/docs/cloud-agent/capabilities",
+      "final_url": "https://cursor.com/docs/cloud-agent/capabilities",
+      "retrieved_at": "2026-08-28T16:40:27.718Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 417,
+      "content_bytes": 17683,
+      "content_sha256": "09c71379db651451ec30afb32a687edfe783934180426eb9a9f5fe45db95381d"
+    },
+    {
+      "index": 3,
+      "file": "03-source.md",
+      "url": "https://cursor.com/docs/agent/agents-window",
+      "final_url": "https://cursor.com/docs/agent/agents-window",
+      "retrieved_at": "2026-08-28T16:40:27.718Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 416,
+      "content_bytes": 2976,
+      "content_sha256": "e9dba4de79bf5dd69f8c7ce6ddbd553fe175f72b34a38f5758b99e63b9c31af3"
+    },
+    {
+      "index": 4,
+      "file": "04-source.md",
+      "url": "https://cursor.com/docs/account/teams/pricing",
+      "final_url": "https://cursor.com/docs/account/teams/pricing",
+      "retrieved_at": "2026-08-28T16:40:27.718Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 416,
+      "content_bytes": 33357,
+      "content_sha256": "7ed0e5e0d231dd3722fdb2c7a164c20a8c459363b6632b1bddb109bb4b41eed1"
+    },
+    {
+      "index": 5,
+      "file": "05-source.md",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+      "final_url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+      "retrieved_at": "2026-08-28T16:40:27.719Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 377,
+      "content_bytes": 1920,
+      "content_sha256": "b866a42b0ec0d60bc8046fed4f688afdf701454abd71f195a324bc7f7bdd6461"
+    },
+    {
+      "index": 6,
+      "file": "06-source.md",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent",
+      "final_url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent",
+      "retrieved_at": "2026-08-28T16:40:27.719Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 326,
+      "content_bytes": 16142,
+      "content_sha256": "57155f48f6afa409fa007198bafd065feadf2074b2b59a1e23812a1731629f1d"
+    },
+    {
+      "index": 7,
+      "file": "07-source.md",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli",
+      "final_url": "https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-copilot-cli",
+      "retrieved_at": "2026-08-28T16:40:27.719Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 382,
+      "content_bytes": 24176,
+      "content_sha256": "9d7ad21f5e456c5dc8b42b81245eea6fd9d80bc28f42a9413c1cc41b523fec14"
+    },
+    {
+      "index": 8,
+      "file": "08-source.md",
+      "url": "https://docs.github.com/en/copilot/concepts/billing/organizations-and-enterprises",
+      "final_url": "https://docs.github.com/en/copilot/concepts/billing/organizations-and-enterprises",
+      "retrieved_at": "2026-08-28T16:40:27.719Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "ok": true,
+      "duration_ms": 382,
+      "content_bytes": 4163,
+      "content_sha256": "9914ecf05ebcd637c11f526f3f0bf6b3fb6ea735a9a8b19df386baf498b282fc"
+    }
+  ]
+}

@@ -12,7 +12,7 @@ A technical founder or CTO at a 10–100 person software company. They still wri
 
 What buyer-critical proof is weak or missing in the public positioning of Cursor and GitHub Copilot, and what narrow positioning hypothesis could a new entrant validate?
 
-This is a public-messaging audit, not a product benchmark. Peak AI is the team name, not a product or vendor.
+This is a constrained synthetic-buyer simulation: apply only the five declared criteria as the skeptical CTO’s questions. It is a public-messaging audit, not a product benchmark or customer-research claim. Peak AI is the team name, not a product or vendor.
 
 ## Ordered buyer criteria
 
@@ -37,7 +37,7 @@ Snapshot status: committed research excerpt; do not describe it as live.
 - 81% agreed they had security and data-privacy concerns.
 - 75.3% said lack of trust in AI answers would remain a reason to ask another person for help.
 
-Interpretation: evaluate observable verification and human-control mechanisms rather than claiming that product marketing proves raw model reliability.
+Interpretation: this broad developer survey is directional rationale for examining verification and human control. It does not validate the priorities of the specific CTO segment declared above, and product marketing cannot prove raw model reliability.
 
 ## Incumbents
 
@@ -82,7 +82,7 @@ Privacy, training use, retention, and formal compliance can block adoption, but 
 
 Write `out/positioning-wedge.md`. Replace it on every live run; the committed file under `demo/output/` is fallback evidence, not a live input.
 
-The report must preserve all five criteria in order, cite every factual claim with URL and retrieval date, distinguish absent public proof from absent capability, and end with either:
+The report must preserve all five criteria in order, give one evidence-grounded skeptical-CTO reaction per criterion, cite every factual claim with URL and retrieval date, distinguish absent public proof from absent capability, and end with either:
 
 - one conditional positioning hypothesis plus a concrete validation test; or
 - “no defensible positioning hypothesis” when evidence is too thin.

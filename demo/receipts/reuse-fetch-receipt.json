@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "command": "node .agents/skills/buyer-proof-gap/scripts/fetch-sources.mjs demo/input/eval-reuse-team-buyer.md",
+  "started_at": "2026-08-28T16:41:38.900Z",
+  "completed_at": "2026-08-28T16:41:39.111Z",
+  "elapsed_ms": 209,
+  "result": "8/8 declared sources live",
+  "content_hashes": "All eight SHA-256 hashes matched demo/receipts/representative-fetch-manifest.json"
+}

@@ -5,12 +5,12 @@
     "members": ["Dan Stinga"]
   },
   "track": "synthetic-buyer-simulations",
-  "problem": "An early-stage AI developer-tool founder needs to turn skeptical technical-buyer priorities and incumbent public evidence into one defensible positioning hypothesis.",
+  "problem": "An early-stage AI developer-tool founder needs a constrained skeptical-CTO simulation that turns incumbent public proof into one testable positioning hypothesis or an honest abstention.",
   "entry_skill": ".agents/skills/buyer-proof-gap/SKILL.md",
   "skills": [
     {
       "path": ".agents/skills/buyer-proof-gap/SKILL.md",
-      "role": "Compares two incumbents' public proof against a declared buyer brief and produces one conditional positioning hypothesis."
+      "role": "Applies a declared skeptical-buyer brief to two incumbents' public proof, returns a buyer reaction per criterion, and produces one conditional positioning hypothesis or an honest abstention."
     }
   ],
   "seed_prompt": "demo/seed-prompt.md",
